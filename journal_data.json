@@ -1,0 +1,38 @@
+[
+    {
+        "date": "2026-12-08",
+        "mood": 4,
+        "note": "not bad",
+        "tags": [
+            "positive"
+        ],
+        "detected_sentiment": "Not available (install TextBlob using: pip install textblob)"
+    },
+    {
+        "date": "2026-12-09",
+        "mood": 3,
+        "note": "happy",
+        "tags": [
+            "relaxation"
+        ],
+        "detected_sentiment": "Not available (install TextBlob using: pip install textblob)"
+    },
+    {
+        "date": "2026-12-10",
+        "mood": 2,
+        "note": "sad",
+        "tags": [
+            "tired"
+        ],
+        "detected_sentiment": "Not available (install TextBlob using: pip install textblob)"
+    },
+    {
+        "date": "2026-12-11",
+        "mood": 4,
+        "note": "better",
+        "tags": [
+            "relaxed"
+        ],
+        "detected_sentiment": "Not available (install TextBlob using: pip install textblob)"
+    }
+]
